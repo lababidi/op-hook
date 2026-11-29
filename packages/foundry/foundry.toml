@@ -11,7 +11,6 @@ evm_version = "cancun"
 gas_limit = "18446744073709551615"
 bytecode_hash = "none"
 fs_permissions = [{ access = "read-write", path = "./"}]
-#mnemonic = "address field fossil hand rug fancy lawn awkward render hunt auto nephew"
 #fork_url = https://eth.llamarpc.com
 #fork_block_number = 230000000 
 
